@@ -40,5 +40,4 @@ dependencies {
     implementation("androidx.lifecycle:lifecycle-runtime-compose:2.8.7")
     implementation("io.github.webrtc-sdk:android:125.6422.07")
     implementation("io.coil-kt:coil-compose:2.7.0")
-    implementation(project(":terminal-view"))
 }

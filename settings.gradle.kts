@@ -18,5 +18,3 @@ dependencyResolutionManagement {
 }
 rootProject.name = "HYRJ"
 include(":app")
-include(":terminal-emulator")
-include(":terminal-view")
